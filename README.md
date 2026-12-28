@@ -1,4 +1,4 @@
-# Hi, I'm Julia! 👋
+# Hi, I'm Julia Zofia! 👋
 
 I'm an **MSc Human Computer Interaction student at Utrecht University**, interested in designing meaningful, inclusive and human-centred technologies.
 
