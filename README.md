@@ -1,6 +1,6 @@
 # Hi, I'm Julia! 👋
 
-I'm an **MSc Human-Computer Interaction student at Utrecht University**, interested in designing meaningful, inclusive and human-centred technologies.
+I'm an **MSc Human Computer Interaction student at Utrecht University**, interested in designing meaningful, inclusive and human-centred technologies.
 
 My interests lie at the intersection of **UX research, interaction design and accessibility**. I'm particularly curious about how technology can support learning, communication and human capabilities, and how research insights can be translated into practical design solutions.
 
