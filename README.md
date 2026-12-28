@@ -14,9 +14,15 @@ My interests lie at the intersection of **UX research, interaction design and ac
 
 ### 💡 Selected Projects
 
-**Topic Dice**
+**Topic Dice – Interactive Physical Prototype**
 
-An interactive project exploring how playful interaction and randomisation can support idea generation, creativity and engagement. The project combines interaction design with a simple game-inspired mechanic to encourage users to discover new topics and perspectives.
+A multidisciplinary project combining interaction design, physical computing and programming. I was responsible for the design and technical implementation of an interactive dice prototype built around an ESP microcontroller, motion and orientation sensors.
+
+My work included:
+- Designing the interaction and user experience.
+- Building the hardware setup using an ESP microcontroller and motion/orientation sensing components.
+- Programming the device to detect and respond to physical movement and orientation.
+- Integrating hardware and software into a functional interactive prototype.
 
 ### 🎓 Background
 
